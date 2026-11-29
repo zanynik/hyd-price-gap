@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyderabad Price Gap Tracker</title>
+<style>
+  :root { --ink:#1d1d1b; --muted:#6b6b66; --line:#e4e2dc; --bg:#faf9f6; --accent:#b3462f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:720px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.7rem; margin:0 0 6px; }
+  .lede { color:var(--muted); margin:0 0 24px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-bottom:14px; }
+  .head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  h2 { font-size:1.1rem; margin:0; }
+  .gap { color:var(--accent); font-weight:700; font-variant-numeric:tabular-nums; }
+  .gap.empty { color:var(--muted); font-weight:400; font-size:.85rem; }
+  .bar { height:8px; background:#f0eee8; border-radius:4px; margin:10px 0 12px; overflow:hidden; }
+  .bar span { display:block; height:100%; background:var(--accent); }
+  .nums { display:flex; gap:32px; }
+  .nums small { display:block; color:var(--muted); font-size:.8rem; }
+  .nums b { font-size:1.2rem; font-variant-numeric:tabular-nums; }
+  .caveat { font-size:.85rem; color:#7a5a12; margin:10px 0 0; }
+  .src { font-size:.78rem; color:var(--muted); margin:4px 0 0; }
+  footer { color:var(--muted); font-size:.85rem; margin-top:28px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hyderabad Price Gap Tracker</h1>
+  <p class="lede">How much of what a Hyderabad household pays for staples is added between the mandi and the shop.
+  The red figure is the share of the retail price that does not reach the wholesale market.</p>
+  
+      <section class="card">
+        <div class="head"><h2>Onion</h2><span class="gap">28%</span></div>
+        <div class="bar"><span style="width:28.3%"></span></div>
+        <div class="nums"><div><small>Mandi (wholesale)</small><b>₹38.25</b></div>
+        <div><small>Retail</small><b>₹53.32</b></div></div>
+        <p class="caveat">Retail figure is All-India average, not a Hyderabad shop price yet.</p>
+        <p class="src">Mandi 2026-11-03: Hyderabad district average (NaPanta)</p><p class="src">Retail 2026-11-27: DoCA Price Monitoring Division (via The Hindu 29 Nov 2026)</p>
+      </section>
+      <section class="card">
+        <div class="head"><h2>Tomato</h2><span class="gap empty">not enough data yet</span></div>
+        <div class="bar"><span style="width:0%"></span></div>
+        <div class="nums"><div><small>Mandi (wholesale)</small><b>—</b></div>
+        <div><small>Retail</small><b>—</b></div></div>
+        
+        
+      </section>
+      <section class="card">
+        <div class="head"><h2>Potato</h2><span class="gap empty">not enough data yet</span></div>
+        <div class="bar"><span style="width:0%"></span></div>
+        <div class="nums"><div><small>Mandi (wholesale)</small><b>—</b></div>
+        <div><small>Retail</small><b>—</b></div></div>
+        
+        
+      </section>
+      <section class="card">
+        <div class="head"><h2>Tur / Arhar dal</h2><span class="gap empty">not enough data yet</span></div>
+        <div class="bar"><span style="width:0%"></span></div>
+        <div class="nums"><div><small>Mandi (wholesale)</small><b>—</b></div>
+        <div><small>Retail</small><b>₹136.64</b></div></div>
+        <p class="caveat">Retail figure is All-India average, not a Hyderabad shop price yet.</p><p class="caveat">Mandi price is often for whole tur; dal needs milling (roughly 70% yield), so part of the gap is processing cost.</p>
+        <p class="src">Retail 2026-11-27: DoCA Price Monitoring Division (via The Hindu 29 Nov 2026)</p>
+      </section>
+      <section class="card">
+        <div class="head"><h2>Rice</h2><span class="gap empty">not enough data yet</span></div>
+        <div class="bar"><span style="width:0%"></span></div>
+        <div class="nums"><div><small>Mandi (wholesale)</small><b>—</b></div>
+        <div><small>Retail</small><b>₹48.35</b></div></div>
+        <p class="caveat">Retail figure is All-India average, not a Hyderabad shop price yet.</p><p class="caveat">Varieties differ widely; compare like with like (e.g. Sona Masuri).</p>
+        <p class="src">Retail 2026-11-27: DoCA Price Monitoring Division (via The Hindu 29 Nov 2026)</p>
+      </section>
+      <section class="card">
+        <div class="head"><h2>Wheat / Atta</h2><span class="gap empty">not enough data yet</span></div>
+        <div class="bar"><span style="width:0%"></span></div>
+        <div class="nums"><div><small>Mandi (wholesale)</small><b>—</b></div>
+        <div><small>Retail</small><b>—</b></div></div>
+        <p class="caveat">Mandi price is for wheat grain; atta adds milling and packing.</p>
+        
+      </section>
+  <footer>
+    <p>Mandi prices: Agmarknet via data.gov.in (modal price, averaged across Hyderabad-area markets on the latest day).
+    Retail prices: shop checks logged in <code>data/retail_prices.csv</code>, plus Department of Consumer Affairs averages where no local check exists yet.
+    Some gap is real cost: transport, storage, wastage, milling and the shopkeeper's wage.</p>
+    <p>A project of <a href="https://www.zeroprofit.food/">Zero Margin Food Systems Foundation</a>. Updated 2026-11-29 05:23 UTC.</p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "generated": "2026-11-29 05:23 UTC",
+  "items": [
+    {
+      "id": "onion",
+      "label": "Onion",
+      "note": "",
+      "mandi": {
+        "date": "2026-11-03",
+        "per_kg": 38.25,
+        "markets": [
+          "Hyderabad district average (NaPanta)"
+        ]
+      },
+      "retail": {
+        "date": "2026-11-27",
+        "per_kg": 53.32,
+        "location": "All-India average",
+        "source": "DoCA Price Monitoring Division (via The Hindu 29 Nov 2026)",
+        "local": false
+      },
+      "gap_pct": 28.3
+    },
+    {
+      "id": "tomato",
+      "label": "Tomato",
+      "note": "",
+      "mandi": null,
+      "retail": null,
+      "gap_pct": null
+    },
+    {
+      "id": "potato",
+      "label": "Potato",
+      "note": "",
+      "mandi": null,
+      "retail": null,
+      "gap_pct": null
+    },
+    {
+      "id": "tur_dal",
+      "label": "Tur / Arhar dal",
+      "note": "Mandi price is often for whole tur; dal needs milling (roughly 70% yield), so part of the gap is processing cost.",
+      "mandi": null,
+      "retail": {
+        "date": "2026-11-27",
+        "per_kg": 136.64,
+        "location": "All-India average",
+        "source": "DoCA Price Monitoring Division (via The Hindu 29 Nov 2026)",
+        "local": false
+      },
+      "gap_pct": null
+    },
+    {
+      "id": "rice",
+      "label": "Rice",
+      "note": "Varieties differ widely; compare like with like (e.g. Sona Masuri).",
+      "mandi": null,
+      "retail": {
+        "date": "2026-11-27",
+        "per_kg": 48.35,
+        "location": "All-India average",
+        "source": "DoCA Price Monitoring Division (via The Hindu 29 Nov 2026)",
+        "local": false
+      },
+      "gap_pct": null
+    },
+    {
+      "id": "wheat_atta",
+      "label": "Wheat / Atta",
+      "note": "Mandi price is for wheat grain; atta adds milling and packing.",
+      "mandi": null,
+      "retail": null,
+      "gap_pct": null
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "_comment": "Maps a basket item to the Agmarknet commodity names that represent it at mandi level. 'processing_note' explains when mandi and retail are not the same product.",
+  "items": [
+    {
+      "id": "onion",
+      "label": "Onion",
+      "agmarknet": ["Onion"],
+      "processing_note": ""
+    },
+    {
+      "id": "tomato",
+      "label": "Tomato",
+      "agmarknet": ["Tomato"],
+      "processing_note": ""
+    },
+    {
+      "id": "potato",
+      "label": "Potato",
+      "agmarknet": ["Potato"],
+      "processing_note": ""
+    },
+    {
+      "id": "tur_dal",
+      "label": "Tur / Arhar dal",
+      "agmarknet": ["Arhar (Tur/Red Gram)(Whole)", "Arhar Dal(Tur Dal)"],
+      "processing_note": "Mandi price is often for whole tur; dal needs milling (roughly 70% yield), so part of the gap is processing cost."
+    },
+    {
+      "id": "rice",
+      "label": "Rice",
+      "agmarknet": ["Rice"],
+      "processing_note": "Varieties differ widely; compare like with like (e.g. Sona Masuri)."
+    },
+    {
+      "id": "wheat_atta",
+      "label": "Wheat / Atta",
+      "agmarknet": ["Wheat", "Wheat Atta"],
+      "processing_note": "Mandi price is for wheat grain; atta adds milling and packing."
+    }
+  ]
+}
