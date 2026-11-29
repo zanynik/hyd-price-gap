@@ -101,7 +101,14 @@ def main() -> int:
     if not api_key:
         print("DATA_GOV_IN_API_KEY is not set; skipping mandi fetch.", file=sys.stderr)
         return 0
-    records = fetch_all(api_key)
+    try:
+        records = fetch_all(api_key)
+    except OSError as exc:  # URLError subclasses OSError
+        # data.gov.in appears to refuse connections from outside India
+        # (e.g. GitHub-hosted runners). Don't fail the whole update.
+        print(f"::warning::Could not reach data.gov.in ({exc}). "
+              "Run this step from an Indian IP (self-hosted runner).", file=sys.stderr)
+        return 0
     rows = filter_records(records, load_commodity_names())
     added = append_new(rows)
     print(f"Fetched {len(records)} Telangana records, {len(rows)} matched, {added} new rows saved.")
